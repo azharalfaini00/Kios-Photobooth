@@ -1,0 +1,6 @@
+{
+  "name": "Korean Photobooth Kiosk",
+  "description": "A premium, feature-rich Korean-style Photobooth web kiosk with AI face alignment, filters, customizable frame templates, GIF animation, and QR-code mobile downloads.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
